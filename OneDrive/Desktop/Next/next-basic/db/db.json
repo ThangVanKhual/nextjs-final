@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Getting Started with Next.js",
+      "content": "Learn the basics of Next.js, including pages, routing, and data fetching.",
+      "author": "Admin",
+      "tags": ["nextjs", "beginner"],
+      "createdAt": "2025-11-24T09:00:00.000Z",
+      "updatedAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Dynamic Routes Explained",
+      "content": "A quick guide to creating dynamic routes like /post/[id] in the app directory.",
+      "author": "Editor",
+      "tags": ["routing", "app-directory"],
+      "createdAt": "2025-11-24T09:10:00.000Z",
+      "updatedAt": "2025-11-24T09:10:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Styling with Tailwind v4",
+      "content": "Tailwind CSS v4 integrates with Next.js for fast styling without configuration.",
+      "author": "Designer",
+      "tags": ["tailwind", "css"],
+      "createdAt": "2025-11-24T09:20:00.000Z",
+      "updatedAt": "2025-11-24T09:20:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Server vs Client Components",
+      "content": "Understand when to use server components and when to mark components as client.",
+      "author": "Tech Writer",
+      "tags": ["react", "components"],
+      "createdAt": "2025-11-24T09:30:00.000Z",
+      "updatedAt": "2025-11-24T09:30:00.000Z"
+    }
+  ]
+}
